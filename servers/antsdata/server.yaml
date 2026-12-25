@@ -1,0 +1,27 @@
+name: antsdata
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: web-scraping
+  tags:
+    - web-scraping
+    - scraping-api
+    - web-data
+    - ai-agents
+    - remote
+about:
+  title: AntsData
+  description: Web scraping API for AI agents. Discover available scrapers, submit asynchronous runs, and pull structured records from LinkedIn, TikTok, Amazon, X, Google SERP and more.
+  icon: https://www.google.com/s2/favicons?domain=antsdata.com&sz=128
+remote:
+  transport_type: streamable-http
+  url: https://api.antsdata.com/mcp
+  headers:
+    Authorization: "Bearer ${ANTSDATA_API_KEY}"
+config:
+  description: Configure the AntsData API key (create one in the AntsData console)
+  secrets:
+    - name: antsdata.api_key
+      env: ANTSDATA_API_KEY
+      example: <YOUR_API_KEY>
